@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2182-construct-string-with-repeat-limit](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 | [3934-smallest-unique-subarray](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3934-smallest-unique-subarray) |
 ## Matrix
 |  |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2182-construct-string-with-repeat-limit](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3498-reverse-degree-of-a-string](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2182-construct-string-with-repeat-limit](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 ## Combinatorics
 |  |
@@ -153,4 +156,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3934-smallest-unique-subarray) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2182-construct-string-with-repeat-limit](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
+## Counting
+|  |
+| ------- |
+| [2182-construct-string-with-repeat-limit](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 <!---LeetCode Topics End-->
