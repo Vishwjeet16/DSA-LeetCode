@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3524-find-x-value-of-array-i](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3525-find-x-value-of-array-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3934-smallest-unique-subarray) |
 ## Hash Table
 |  |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3524-find-x-value-of-array-i](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3525-find-x-value-of-array-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Geometry
 |  |
 | ------- |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Combinatorics
 |  |
 | ------- |
@@ -109,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
