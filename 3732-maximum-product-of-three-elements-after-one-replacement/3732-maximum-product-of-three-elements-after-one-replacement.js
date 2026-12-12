@@ -12,5 +12,5 @@ var maxProduct = function(nums) {
             b = x;
         }
     }
-    return a * b * 100_000;
+    return a * b * 100000;
 };
