@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3524-find-x-value-of-array-i](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3525-find-x-value-of-array-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3934-smallest-unique-subarray) |
 ## Hash Table
 |  |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2182-construct-string-with-repeat-limit](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2182-construct-string-with-repeat-limit) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3934-smallest-unique-subarray) |
 ## Matrix
 |  |
@@ -124,10 +126,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
 | [3498-reverse-degree-of-a-string](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Segment Tree
 |  |
 | ------- |
