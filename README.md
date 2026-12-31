@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vishwjeet16/DSA-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
